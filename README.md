@@ -26,11 +26,7 @@ Read from the saved model file (`typhoid_lstm_model.keras`, saved with Keras 3.1
 - Framework: TensorFlow / Keras
 
 ## Dataset
-- Time-series water-quality and typhoid case data
-- _TODO (Jai): add dataset name / source link_
-
-## Results
-- _TODO (Jai): add test metrics from the training notebook (e.g. MSE / MAE)_
+- Time-series data: each sample is 20 time steps × 20 features (from the model input shape). The dataset itself is not included in this repo.
 
 ## Status / known issues
 Being upfront so anyone running it knows what to expect:
